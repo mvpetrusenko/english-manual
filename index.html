@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Manual | A1–B2 Lessons</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="header-inner">
+        <h1 class="logo">English Manual</h1>
+        <div class="header-actions">
+          <button type="button" class="theme-switcher" aria-label="Switch theme" title="Switch theme">
+            <span class="theme-icon theme-icon-dark" aria-hidden="true">☀️</span>
+            <span class="theme-icon theme-icon-light" aria-hidden="true">🌙</span>
+          </button>
+          <div class="level-badges">
+            <!-- A1, A2, B1, B2 rendered by js/app.js -->
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <aside class="sidebar">
+        <nav class="lesson-nav">
+          <div class="nav-label">Lessons</div>
+          <!-- Lesson buttons rendered by js/app.js -->
+        </nav>
+
+        <nav class="section-nav" aria-label="Lesson sections">
+          <div class="nav-label">Sections</div>
+          <button type="button" class="section-item active" data-section="0" aria-current="page">
+            <span class="section-icon">📖</span>
+            Read & Answer
+          </button>
+          <button type="button" class="section-item" data-section="1">
+            <span class="section-icon">🎤</span>
+            Speaking
+          </button>
+          <button type="button" class="section-item" data-section="2">
+            <span class="section-icon">🎧</span>
+            Listen & Do
+          </button>
+          <button type="button" class="section-item" data-section="3">
+            <span class="section-icon">📐</span>
+            Grammar Rule
+          </button>
+          <button type="button" class="section-item" data-section="4">
+            <span class="section-icon">✏️</span>
+            Grammar Exercises
+          </button>
+          <button type="button" class="section-item" data-section="5">
+            <span class="section-icon">📝</span>
+            Writing
+          </button>
+          <button type="button" class="section-item" data-section="6">
+            <span class="section-icon">📋</span>
+            Homework
+          </button>
+        </nav>
+      </aside>
+
+      <article class="content">
+        <div class="content-header">
+          <span class="level-tag level-a1">A1</span>
+          <h2 class="lesson-heading">Lesson 1. About me</h2>
+          <div class="pagination" role="navigation" aria-label="Section pagination">
+            <button type="button" class="pagination-btn prev" aria-label="Previous section" disabled>
+              <span>Previous</span>
+            </button>
+            <span class="pagination-label">
+              <span class="current-section">1</span> / <span class="total-sections">7</span>
+            </span>
+            <button type="button" class="pagination-btn next" aria-label="Next section">
+              <span>Next</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="sections">
+          <!-- Panels rendered by js/app.js from data/lessons.js -->
+        </div>
+      </article>
+    </main>
+  </div>
+  <script src="data/lessons.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
